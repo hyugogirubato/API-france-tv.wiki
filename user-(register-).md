@@ -19,7 +19,7 @@
 | device | app_mobile_android |
 | email| **EMAIL** |
 | gender | m |
-| password | PASSWORD |
+| password | **PASSWORD** |
 | subscribe | false |
 | username | |
 | zipCode | 75000 |
