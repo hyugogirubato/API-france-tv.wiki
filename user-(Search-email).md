@@ -1,7 +1,7 @@
 
 | Protocol | Method | URL|
 |:--------------:|:-------------:|:-------------:|
-| HTTP| GET| https://proxy-gin.francetv.fr/v3/francetv-android/user/search-email |
+| HTTP| POST | https://proxy-gin.francetv.fr/v3/francetv-android/user/search-email |
 
 ## Headers
 | Key | Value|
