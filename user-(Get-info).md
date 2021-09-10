@@ -8,7 +8,8 @@
 |:--------------:|:-------------:|
 | X-Refresh-Token | **X_REFRESH_TOKEN** |
 | Authorization | **AUTHORIZATION** |
-| X-Source | francetv-android |
+| User-Agent | okhttp/3.12.10 |
+| X-Source | francetv |
 
 ## Response
 TODO: add response information
